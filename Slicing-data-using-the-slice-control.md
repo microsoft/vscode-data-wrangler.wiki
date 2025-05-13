@@ -1,6 +1,8 @@
 ## Overview
 The slice control allows a user to to view specific ranges of their multi-dimensional data specified by a slicing expression. For example, you can view a 2-dimensional slice of an 3-dimensional array or tensor.
 
+<img width="248" alt="image" src="https://github.com/user-attachments/assets/dab434ed-0491-4992-ab3b-1cd5aa22851a" />
+
 ## Supported data types
 This control is only visible for the following currently supported types:
 * `numpy.ndarray`
